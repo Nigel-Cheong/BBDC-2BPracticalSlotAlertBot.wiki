@@ -1,17 +1,13 @@
 Welcome to the 2BRidingSlotAlert wiki!
 
-*NOTE: All data stored in the JSON file is kept locally on your computer and should be kept private at all cost*
+***NOTE: All data stored in the JSON file is kept locally on your computer and should be kept private at all cost***
 # setting up credentials.json file
-
-***
 
 ## loginCredentials
 
 ### username - This should contain your NRIC, enclosed in quoation marks, which will be placed into the ID textfield on the bbdc login portal page. (eg. "S1234567A")
 
 ### password - This should contain your password for login on bddc login portal page
-
-***
 
 ## telegramCredentials
 
@@ -27,8 +23,6 @@ Welcome to the 2BRidingSlotAlert wiki!
 #### How to get your chat ID
 1) Open telegram and search for @RawDataBot
 2) Copy your chatID and paste into credentials.json, under chatID
-
-***
 
 ## generalSettings
 
