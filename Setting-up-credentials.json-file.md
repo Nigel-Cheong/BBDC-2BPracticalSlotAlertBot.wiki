@@ -2,6 +2,8 @@ Welcome to the 2BRidingSlotAlert wiki!
 
 ***NOTE: All data stored in the JSON file is kept locally on your computer and should be kept private at all cost***
 
+***
+
 ## loginCredentials
 
 ### username
@@ -18,6 +20,7 @@ Data type: string
 
 example: _"123456"_
 
+***
 
 ## telegramCredentials
 
@@ -29,21 +32,19 @@ Data type: string
 example: _"2514112:dNibBikh-NOnBBjkNJOJNOH"_
 
 #### How to get telegram bot ID
-1) Open telegram and search for @BotFather
-2) Type "/newbot" and complete the process to set up a new bot
-3) Copy the token and place it into credentials.json, under telebotID
+Refer to setting up telegram bot wiki page [here](https://github.com/C-Nigel/BBDC-2BPracticalSlotAlertBot/wiki/Creating-a-new-telegram-bot)
 
 ### chatID
-This contains your chat ID provided by telegram. It is to allow telegram to identify and enable sending of alerts to you.
+This contains your chat ID provided by telegram. It is to allow telegram to identify your device and send alerts to you.
 
 Data type: string
 
 example: _"623424142"_
 
 #### How to get your chat ID
-1) Open telegram and search for @RawDataBot
-2) Copy your chatID and paste into credentials.json, under chatID
+Chat ID will be automatically filled and verified for you
 
+***
 
 ## generalSettings
 
