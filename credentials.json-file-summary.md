@@ -1,4 +1,4 @@
-Welcome to the 2BRidingSlotAlert wiki!
+credentials.json will be automatically created when you run "start.py" script for the first time.
 
 ***NOTE: All data stored in the JSON file is kept locally on your computer and should be kept private at all cost***
 
